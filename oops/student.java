@@ -49,6 +49,24 @@ class student{
 	}
 }*/
 
+
+class student{
+	public static void main(String args[]){
+		quiz obj= new quiz("elavarasan");
+		int no_of_quiz=5;
+		int score[]={50,70,60,55,68};
+		for(int i=0;i<no_of_quiz;i++){
+			obj.addscore(score[i]);
+		}
+		System.out.println("your name "+obj.getname());
+		System.out.println("no of quiz "+no_of_quiz);
+		System.out.println("your Score "+obj.showscore());
+		System.out.println("your avergae score "+obj.showavgscore());
+
+ 
+	}
+}
+
 class quiz{
 	private String name;
 	private int total_score;
@@ -70,22 +88,5 @@ class quiz{
 	}
 	public int showavgscore(){
 		return total_score/count;
-	}
-}
-
-class student{
-	public static void main(String args[]){
-		quiz obj= new quiz("elavarasan");
-		int no_of_quiz=5;
-		int score[]={50,70,60,55,68};
-		for(int i=0;i<no_of_quiz;i++){
-			obj.addscore(score[i]);
-		}
-		System.out.println("your name "+obj.getname());
-		System.out.println("no of quiz "+no_of_quiz);
-		System.out.println("your Score "+obj.showscore());
-		System.out.println("your avergae score "+obj.showavgscore());
-
- 
 	}
 }
